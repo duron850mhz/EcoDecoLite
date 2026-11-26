@@ -1,0 +1,31 @@
+# ===== ビルド出力 =====
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Pp]ublish/
+
+# ===== Visual Studio =====
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# ===== このアプリの実行時生成ファイル =====
+# ユーザーごとの設定・ウィンドウ位置サイズが保存されるため、リポジトリには含めない
+config.json
+# 変換エラーログ
+log/
+
+# ===== OS =====
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# ===== その他 =====
+*.log
+*.tmp
+*.cache
